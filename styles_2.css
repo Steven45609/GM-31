@@ -1,0 +1,16 @@
+body{
+    font-family: 'Bell MT', 'Playfair Display', Georgia, serif;
+    background-color: #e2e2dcff;
+}
+
+.carousel-item img {
+  height: 300px; /* o 350px, ajusta según tu gusto */
+  object-fit: cover; /* llena el espacio sin deformar */
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .carousel-item img {
+    height: 500px; /* más alto en pantallas grandes */
+  }
+}

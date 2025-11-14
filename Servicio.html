@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Servicios - HOTEL GRAN MARQUÉZ</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="styles_2.css"/>
+  <link rel="stylesheet" href="https://img.icons8.com/officel/80/netflix.png" rel="stylesheet">
+  <link rel="stylesheet" href="https://img.icons8.com/ios-filled/50/hbo.png" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25d366;
+      color: white;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 35px;
+      box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+      z-index: 1000;
+      animation: pulse 2s infinite;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .whatsapp-float i {
+      margin-top: 10px;
+    }
+
+    .whatsapp-float:hover {
+      background-color: #1ebe5d;
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #25d366;
+      text-decoration: none;
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6);
+      }
+      70% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+      }
+      100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-light position-fixed top-0 start-0 w-100 shadow-sm" id="navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center fw-bold text-dark" href="index.html">
+      <img src="Logo-Gran-Marquéz.svg" alt="Logo" width="40" height="40" class="me-2">
+      HOTEL GRAN MARQUÉZ
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav gap-2 align-items-lg-center">
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="index.html">INICIO</a>
+        </li>
+        <li class="nav-item dropdown d-flex align-items-center">
+          <a class="nav-link text-dark fw-semibold" href="Habitaciones.html">
+            HABITACIONES
+          </a>
+          <a class="nav-link dropdown-toggle dropdown-toggle-split text-dark fw-semibold px-1" 
+              href="#" 
+              id="habitacionesDropdown" 
+              role="button" 
+              data-bs-toggle="dropdown" 
+              aria-expanded="false">
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Simple.html">Simple</a></li>
+            <li><a class="dropdown-item" href="H.M con baño compartido.html">Matrimonial(con baño compartido)</a></li>
+            <li><a class="dropdown-item" href="Matrimonial.html">Matrimonial</a></li>
+            <li><a class="dropdown-item" href="Doble.html">Doble/Familiar/Triple</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="Servicio.html">SERVICIO</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="https://wa.link/u9j87k">RESERVA</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="Ubicacion.html">UBICACIÓN</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<br>
+<br>
+<section class="py-5 bg-light" id="servicios">
+  <div class="container text-center">
+    <h1 class="fw-bold text-black mb-5">Nuestros Servicios</h1>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <i class="bi bi-wifi text-primary" style="font-size: 50px;"></i>
+          <h5 class="card-title mt-3 fw-semibold">Conexión Wi-Fi Gratuita</h5>
+          <p class="text-muted">Mantente conectado en todo momento con nuestra red, disponible en todas las áreas del hotel.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <img width="60" height="60" src="https://img.icons8.com/officel/80/netflix.png" alt="Netflix"/>
+          <h5 class="card-title mt-3 fw-semibold">Netflix Gratis</h5>
+          <p class="text-muted">Disfruta de tus series y películas favoritas en la comodidad de tu habitación.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <img width="60" height="60" src="https://img.icons8.com/ios-filled/50/hbo.png" alt="HBO"/>
+          <h5 class="card-title mt-3 fw-semibold">HBO Max Gratis</h5>
+          <p class="text-muted">Relájate con una gran selección de contenido exclusivo disponible sin costo adicional.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <i class="bi bi-car-front-fill text-primary" style="font-size: 50px;"></i>
+          <h5 class="card-title mt-3 fw-semibold">Cochera Privada</h5>
+          <p class="text-muted">Tu vehículo estará seguro en nuestras cocheras privadas, disponibles las 24 horas.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <i class="bi bi-shield-lock-fill text-primary" style="font-size: 50px;"></i>
+          <h5 class="card-title mt-3 fw-semibold">Seguridad 24/7</h5>
+          <p class="text-muted">Contamos con cámaras de seguridad y personal disponible todo el día para tu tranquilidad.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <i class="bi bi-person-check-fill text-primary" style="font-size: 50px;"></i>
+          <h5 class="card-title mt-3 fw-semibold">Atención Personalizada</h5>
+          <p class="text-muted">Nuestro equipo está siempre dispuesto a ayudarte para que disfrutes de una estadía inolvidable.</p>
+        </div>
+      </div>
+      <div class="col mx-auto">
+        <div class="card-body-2 h-100 p-4">
+          <i class="bi bi-gift-fill text-primary" style="font-size: 50px;"></i>
+          <h5 class="card-title mt-3 fw-semibold">Cortesías Especiales</h5>
+          <p class="text-muted">Recibe detalles especiales y beneficios exclusivos al hospedarte con nosotros.</p>
+        </div>
+      </div>
+    </div>
+    <p class="fs-5 mt-5 fw-semibold text-secondary">
+      ¡Disfruta de todos estos servicios durante tu estadía con nosotros!
+    </p>
+  </div>
+</section>
+<section class="py-5">
+  <div class="container">
+    <div id="carouselExample" class="carousel slide shadow rounded overflow-hidden" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="Netflix.jpg" class="d-block w-100" alt="Netflix">
+        </div>
+        <div class="carousel-item">
+          <img src="HBO MAX.jpg" class="d-block w-100" alt="HBO">
+        </div>
+        <div class="carousel-item">
+          <img src="Cochera GRAN MARQUEZ.jpeg" class="d-block w-100" alt="Cochera">
+        </div>
+        <div class="carousel-item">
+          <img src="Seguridad de 24 horas 2.jpg" class="d-block w-100 seguridad-img" alt="Seguridad">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="text-white text-center py-4">
+  <div class="container">
+    <p class="mb-2">&copy; 2025 Hotel GRAN MARQUÉZ | Todos los derechos reservados</p>
+    <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-3">
+      <a href="https://www.facebook.com/HotelGranMarquez.Ilo/" class="text-white text-decoration-none">
+        <i class="bi bi-facebook"></i> Facebook
+      </a>
+      <span><i class="bi bi-telephone"></i> +051 978 030021</span>
+      <span><i class="bi bi-telephone-fill"></i> 053-630038</span>
+      <a href="mailto:granmarquez.adm@hotmail.com" class="text-white text-decoration-none">
+        <i class="bi bi-envelope"></i> granmarquez.adm@hotmail.com
+      </a>
+    </div>
+  </div>
+  <script>
+  const carouselElement = document.querySelector('#carouselExample');
+  const carousel = new bootstrap.Carousel(carouselElement, {
+    interval: 3000,
+    ride: 'carousel'
+  });
+</script>
+</footer>
+<a href="https://wa.link/u9j87k"
+     class="whatsapp-float"
+     target="_blank"
+     title="Reservar por WhatsApp">
+     <i class="bi bi-whatsapp"></i>
+  </a>
+</body>
+</html>
